@@ -34,7 +34,7 @@ scanForECUs()
 29
 2C
 30
-40
+40: 22F190 return VIN
 43
 44
 56
