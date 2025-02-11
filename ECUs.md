@@ -48,6 +48,31 @@ scanForECUs()
 F0
 ```
 
+## ECU names
+
+ECU | ECU (dec) | ECU name
+-- | -- | --
+01 | 1 | Airbag
+06 | 6 | Transmission service
+0D | 13 | Tailgate Remote Control Module
+10 | 16 | Central Gateway Module
+18 | 24 | Electronic Transmission Control
+19 | 25 | Steering Wheel Module Front
+29 | 41 | Dynamic Stability Control
+2C | 44 | Parking Maneuver Assistant
+30 | 48 | Electric Power Steering
+40 | 64 | Body Domain Controller
+43 | 67 | Main Light Module Left
+44 | 68 | Main Light Module Right
+56 | 86 | Vehicle Data
+5D | 93 | Camera Driver Assistance System
+60 | 96 | Instrument Cluster/Combination Meter
+61 | 97 | Emergency Call
+63 | 99 | Head unit
+67 | 103 | Central Control Unit
+78 | 120 | Integrated Heating and Air Conditioning Automatic
+86 | 134
+
 Raw responses:
 
 ```
